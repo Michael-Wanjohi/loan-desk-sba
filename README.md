@@ -49,11 +49,11 @@ About 4% of loans default, so a random ranking would score about 0.04 on PR-AUC.
 | `cp5_models.R` | The random forest and XGBoost default models |
 | `cp6_fairness.R` | The fairness audit of who gets funded |
 | `cp7_dashboard.html` | An earlier dashboard prototype: download it and open it in a browser, no R needed |
-| `1_project_code_and_app.zip` | All code and results, plus the final team app (R Shiny) |
-| `2_data_model_tables.zip`, `3_data_clean_loans.zip` | The cleaned public SBA data the scripts read |
+| `loan-desk-sba_part1_code_and_app.zip` | All code and results, plus the final team app (R Shiny) |
+| `loan-desk-sba_part2_model_tables.zip`, `loan-desk-sba_part3_more_data_and_dashboard.zip`, `loan-desk-sba_part4_clean_loans.zip` | The cleaned public SBA data the scripts read, and the prototype dashboard's data |
 
 ## Run it
-Download the three zip files and unzip them into the same place, so they form one `loan-desk-sba` folder. Use that folder as the working directory.
+Download the four zip files and unzip them into the same place, so they form one `loan-desk-sba` folder. Use that folder as the working directory.
 
 **The app:** run `loan_desk_app/install_packages.R` once, then in R:
 ```r
